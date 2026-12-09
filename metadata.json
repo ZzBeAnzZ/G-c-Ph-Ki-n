@@ -1,0 +1,6 @@
+{
+  "name": "Góc Phụ Kiện",
+  "description": "Cửa hàng phụ kiện điện thoại chính hãng: ốp lưng, cáp sạc, củ sạc nhanh, kính cường lực, tai nghe và pin dự phòng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
